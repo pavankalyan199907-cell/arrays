@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let movies = [
+            { id: 1, title: "Bahubali", rating: 9 },
+            { id: 2, title: "Pushpa", rating: 8 },
+            { id: 3, title: "RRR", rating: 10 },
+            { id: 4, title: "Salaar", rating: 7 }
+        ];
+
+        const moviesTitles = movies.map(moives => moives.title);
+        console.log(moviesTitles);
+        const moviesRatings = movies.map(moives => moives.rating);
+        console.log(moviesRatings);
+        const increase1 = movies.map(moives => moives.rating + 1);
+        console.log(increase1);
+
+        const greaterthen8 = movies.filter(moives => moives.rating > 8);
+        console.log(greaterthen8);
+        const greaterthen9 = movies.filter(moives => moives.rating < 9);
+        console.log(greaterthen9);
+        const movieId3 = movies.find(movie => movie.id === 3);
+        console.log(movieId3)
+        const moiveName = movies.find(movie => movie.title === "Pushpa");
+        console.log(moiveName)
+        const total = movies.reduce((sum, movie) => sum + movie.rating, 0)
+        console.log(total)
+
+    </script>
+    <script>
+
+        console.log("TASK 2")
+        const products = [
+            { id: 1, name: "Laptop", price: 50000 },
+            { id: 2, name: "Mouse", price: 500 },
+            { id: 3, name: "Keyboard", price: 1500 },
+            { id: 4, name: "Monitor", price: 12000 }
+        ];
+
+
+        const productNames = products.map(products => products.name)
+        console.log(productNames)
+        const productPrices = products.map(products => products.price)
+        console.log(productPrices)
+        const incressCost = products.map(products => products.price + 1000)
+        console.log(incressCost)
+        const Morethen = products.filter(products => products.price > 1000)
+        console.log(Morethen)
+        const lessthen = products.filter(products => products.price < 1000)
+        console.log(lessthen)
+        const getId = products.find(products => products.id = 2)
+        console.log(getId)
+        const getname = products.find(products => products.name === "Monitor")
+        console.log(getname)
+        const sumoff = products.reduce((sum, products) => sum + products.price, 0)
+        console.log(sumoff)
+    </script>
+    <script>
+        console.log("TASK 3")
+        const scores = [45, 80, 20, 100, 60];
+        const Add10 = scores.map(scores => scores + 10)
+        console.log(Add10)
+        const Add5 = scores.map(scores => scores + 5)
+        console.log(Add5)
+        const GetMoreThen50 = scores.filter(scores => scores > 50)
+        console.log(GetMoreThen50)
+        const GetMoreThenEqual80 = scores.filter(scores => scores >= 80)
+        console.log(GetMoreThenEqual80)
+        const Findoutmore70 = scores.find(scores => scores > 70)
+        console.log(Findoutmore70)
+        const Findoutmorequal100 = scores.find(scores => scores === 100)
+        console.log(Findoutmorequal100)
+        const totalscore = scores.reduce((sum, scores) => sum + scores, 0)
+        console.log(totalscore)
+        const averagescore = scores.reduce((sum, scores) => sum + scores, scores.length)
+        console.log(averagescore)
+    </script>
+    <script>
+        console.log("TASK 4")
+        const students = [
+            { name: "Ravi", marks: 90 },
+            { name: "Priya", marks: 75 },
+            { name: "Rahul", marks: 40 },
+            { name: "Anu", marks: 95 }
+        ];
+        const StudentNames = students.map(StudentNames => StudentNames.name);
+        console.log(StudentNames);
+        const StudentMarks = students.map(StudentNames => StudentNames.marks);
+        console.log(StudentMarks);
+        const StudentMarksAdd5 = students.map(StudentNames => StudentNames.marks + 5);
+        console.log(StudentMarksAdd5);
+        const above80 = students.filter(students => students.marks > 80);
+        console.log(above80)
+        const above50 = students.filter(students => students.marks < 50);
+        console.log(above50)
+        const findname = students.find(students => students.name = "Rahul");
+        console.log(findname)
+        const findstudent = students.find(students => students.marks > 90);
+        console.log(findstudent)
+        const totalmarks = students.reduce((sum, students) => sum + students.marks, 0)
+        console.log(totalmarks)
+    </script>
+    <script>
+        console.log("TASK 5")
+        const foodOrders = [
+            { item: "Pizza", price: 300 },
+            { item: "Burger", price: 150 },
+            { item: "Biryani", price: 250 },
+            { item: "Ice Cream", price: 100 }
+        ];
+        const itemnames = foodOrders.map(foodOrders => foodOrders.item);
+        console.log(itemnames)
+        const foodPrice = foodOrders.map(foodOrders => foodOrders.price);
+        console.log(foodPrice);
+        const increasePrice = foodOrders.map(foodOrders => foodOrders.price + 50);
+        console.log(increasePrice);
+        const pricemorethen200 = foodOrders.filter(foodOrders => foodOrders.price > 200);
+        console.log(pricemorethen200)
+        const pricelessthen250 = foodOrders.filter(foodOrders => foodOrders.price < 250);
+        console.log(pricelessthen250)
+
+        const findeBiryani = foodOrders.find(foodOrders => foodOrders.item === "Biryani");
+        console.log(findeBiryani)
+        const findefooditem = foodOrders.find(orders => orders.price >= 250);
+        console.log(findefooditem)
+        const totalFoodBill = foodOrders.reduce((sum, students) => sum + students.price, 0)
+        console.log(totalFoodBill)
+    </script>
+    <script>
+        console.log("TASK 6")
+        const movie = ["Arjun", "don", "mass Maharaju", "dj"]
+        const uppercaseMovies = movie.map(movie => movie.toUpperCase());
+        console.log(uppercaseMovies);
+        const product = ["car", "moblie", "airbrids"]
+        const lowercase = product.map(product => product.toLowerCase())
+        console.log(lowercase)
+
+        const startwith = movie.map(product => product.startsWith("r"))
+        console.log(startwith)
+
+        const longTitleMovies = movie.filter(movie => movie.length > 5);
+        console.log(longTitleMovies);
+
+        const cricketScores = [120, 85, 45, 160, 92];
+        const studentMarks = [88, 92, 79, 95, 64];
+        const mostexpensiveproduct = studentMarks.find(studentMarks => studentMarks > 1000)
+        console.log("mostexpensiveproduct" + "" + mostexpensiveproduct)
+        const totalScores = cricketScores.reduce((sum, score) => sum + score, 0);
+
+
+        const totalMarks = studentMarks.reduce((sum, mark) => sum + mark, 0);
+
+        const combinedTotal = totalScores + totalMarks;
+
+        console.log("Total Cricket Scores:", totalScores);
+        console.log("Total Student Marks:", totalMarks);
+        console.log("Combined Total:", combinedTotal);
+
+        const product1 = [
+            { id: 1, name: "Laptop", price: 50000 },
+            { id: 2, name: "Mouse", price: 500 },
+            { id: 3, name: "Keyboard", price: 1500 },
+            { id: 4, name: "Monitor", price: 1000 }
+        ];
+        const prices = product1.map(p => p.price);
+        const highestPrice = Math.max(...prices);
+
+        console.log(highestPrice);
+        const hightscroe=cricketScores.map(s =>s.cricketScores)
+        const scroe=Math.max(...cricketScores);
+        console.log(scroe)
+         let moviesRatings1 = [
+            { id: 1, title: "Bahubali", rating: 9 },
+            { id: 2, title: "Pushpa", rating: 8 },
+            { id: 3, title: "RRR", rating: 10 },
+            { id: 4, title: "Salaar", rating: 7 }
+        ];
+        let ratings =moviesRatings1.map(m =>m.rating)
+        let hightestRatings=Math.max(...ratings)
+        console.log(hightestRatings)
+
+        let pavankalyan=[
+           { id: 1, title: "Bahubali", rating: 9 },
+            { id: 2, title: "Pushpa", rating: 8 },
+            { id: 3, title: "RRR", rating: 10 },
+            { id: 4, title: "Salaar", rating: 7 }
+       
+        ];
+        let a=pavankalyan.map(m =>m.id <=2);
+        console.log(...a)
+        let b=pavankalyan.find(pavankalyan=>pavankalyan.rating ===7)
+        console.log(b);
+        let c=pavankalyan.filter(pavankalyan=> pavankalyan.rating!==8)
+         console.log(...c);
+          let d=pavankalyan.map(pavankalyan=> pavankalyan.rating+5)
+         console.log(...d);
+         let e=pavankalyan.map(pavankalyan=> pavankalyan.rating*2)
+         console.log(...e);
+
+    </script>
+</body>
+
+</html>
